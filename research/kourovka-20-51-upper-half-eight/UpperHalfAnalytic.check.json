@@ -1,0 +1,156 @@
+{
+  "lean": "4.33.1",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "goldbach_lean": "9d4c3a4010d42aedd9e7231bf94386019cfffccc",
+  "lean_architect": "78dd66840d3efe8c824c699fc03381cec817c271",
+  "checker": "local Lean kernel; fresh directory for all 13 project modules; cached compiled dependencies",
+  "files": [
+    {
+      "file": "UpperHalfSieve.lean",
+      "sha256": "7fac69df67ff33ce3ee67353ae89e2c33edc1c82c23a3244ea69bde8e1c59d75",
+      "theorems": [
+        "Kourovka2051.UpperHalf.eight_factors",
+        "Kourovka2051.UpperHalf.hyperbolaEquiv",
+        "Kourovka2051.UpperHalf.total_roots",
+        "Kourovka2051.UpperHalf.local_root_iff",
+        "Kourovka2051.UpperHalf.short_gap_count"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfVariance.lean",
+      "sha256": "5825670760ee42e7ba9b16edaefb5779ca4d5c9a83eafd63370acc03891971a0",
+      "theorems": [
+        "Kourovka2051.Variance.second_moment",
+        "Kourovka2051.Variance.exceptional_count",
+        "Kourovka2051.Variance.window_exceptional_count",
+        "Kourovka2051.Variance.exceptional_family",
+        "Kourovka2051.Variance.exponential_block",
+        "Kourovka2051.Variance.relative_exceptional_block",
+        "Kourovka2051.Variance.euler_comparison",
+        "Kourovka2051.Variance.crude_euler_comparison",
+        "Kourovka2051.Variance.interval_fluctuation",
+        "Kourovka2051.Variance.typical_euler_products",
+        "Kourovka2051.Variance.ordinary_root_product"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfDistribution.lean",
+      "sha256": "b816090218294a06ee4e0bee92b2b61474a53921d686f84d95bc7a4f5e3bfbbc",
+      "theorems": [
+        "Kourovka2051.Distribution.unit_of_root",
+        "Kourovka2051.Distribution.root_count_mul",
+        "Kourovka2051.Distribution.prime_root_bound",
+        "Kourovka2051.Distribution.modulus_error",
+        "Kourovka2051.Distribution.prime_product_roots",
+        "Kourovka2051.Distribution.weighted_error",
+        "Kourovka2051.Distribution.root_mass",
+        "Kourovka2051.Distribution.root_weighted_error_sq",
+        "Kourovka2051.Distribution.quadraticSieve",
+        "Kourovka2051.Distribution.quadraticSieve_sifted",
+        "Kourovka2051.Distribution.quadraticSieve_multSum",
+        "Kourovka2051.Distribution.rough_witness_of_positive_sieve"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfWitness.lean",
+      "sha256": "1523bb5ea8e41d62729ea5b6e91ef624ce82edabbf75133018da2001e6350edb",
+      "theorems": [
+        "Kourovka2051.eight_of_positive_upper_half_sieve"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfDensity.lean",
+      "sha256": "fd76bb5ade6af54555eb747ece60df944c087299d413e4402178050b92dd89ec",
+      "theorems": [
+        "Kourovka2051.count_of_typical_witnesses",
+        "Kourovka2051.density_of_block_counts"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfProduct.lean",
+      "sha256": "1226a148491d0363f01593a069ac3c3831e0142537f0a447fa28a3295359c78d",
+      "theorems": [
+        "Kourovka2051.typical_mertens_large",
+        "Kourovka2051.mertens_squared",
+        "Kourovka2051.typical_mertens_all"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfRosser.lean",
+      "sha256": "1ca583e0ae8c32f86ca2e86713c3da02b5418f1d3b438e2eb1e3520f477cbdc9",
+      "theorems": [
+        "Kourovka2051.quadratic_rosser_lower",
+        "Kourovka2051.almost_all_eight_of_rosser_gap"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfAP.lean",
+      "sha256": "e00ac76226e680c13a5fcd321912b8aa67a9fd0d387beea542597ebee28f18e9",
+      "theorems": [
+        "Kourovka2051.quadratic_rosser_prefix_lower",
+        "Kourovka2051.bv40",
+        "Kourovka2051.block_bv40",
+        "Kourovka2051.rounded_cutoff"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfFactor.lean",
+      "sha256": "a2d067685a366ef9617b732aac9e93972e2b77f2134d5e76dead91c4bf31922e",
+      "theorems": [
+        "Kourovka2051.lower_factor_pos"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfLocal.lean",
+      "sha256": "4592a84237a6230b31e400f19cd513c330fc1bf217c1cd80e9e78c3f2e791e4e",
+      "theorems": [
+        "Kourovka2051.dimension_of_integer_products",
+        "Kourovka2051.typical_dimension_one"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfError.lean",
+      "sha256": "9d9a3f42401101192c7f85b02b5f22132a8da6a4e55852c2a864ed4855d96de0",
+      "theorems": [
+        "Kourovka2051.prefix_envelope",
+        "Kourovka2051.weighted_block_error"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfMain.lean",
+      "sha256": "d6ed7e0b602c0cf2c6331fc11fe2100c08aed9e0d3eaa65746614d538e730c56",
+      "theorems": [
+        "Kourovka2051.uniform_quadratic_main",
+        "Kourovka2051.typical_main_scale"
+      ],
+      "exit_code": 0
+    },
+    {
+      "file": "UpperHalfAlmostAll.lean",
+      "sha256": "94c3bae8613aa7fb6513a28f0eedcdf2f8e5ffb4bd5c64d2c2e25004b1d7fab5",
+      "theorems": [
+        "Kourovka2051.almost_all_prime_eight"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "printed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "final_theorem": "Kourovka2051.almost_all_prime_eight",
+  "almost_all_eight_factors_verified": true
+}
