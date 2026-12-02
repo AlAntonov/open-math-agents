@@ -1,0 +1,2 @@
+'CaseFour.pattern21_of_case4_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CaseFour.Scales.h1_of_case4_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
