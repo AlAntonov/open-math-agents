@@ -1,0 +1,10 @@
+import ScalesRankGraph
+namespace ScalesSearch.Orbit
+open Domains
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+private def tape := 0x50a1c2854b3833b9ad83240d343b85d35b3c57341865cedd867eee6b60ce1f8b7e3e6bd6c193a70d3420b9a1c00d0a140379c19c0b0c026858a1404e6c307069ad828060367060c0033c001a683061834d0cf26ae861a1cd06183030d358341a1674a
+private theorem checked : readTree rankGraph 3 (restrict rankGraph (domainOf 0x100220114100a0178310c005488150838220d0108808000f74400b7ff985998bc00000000000100000000000000000000) 1 130) tape = some 0 := by decide +kernel
+theorem rankStep395 (prior : RanksSound 0x100220114100a0178310c005488150838220d0108808000f74400b7ff985998bc00000000000100000000000000000000) : RanksSound 0x100220114100a0178310c005488150838220d0108808000f74400b7ff985998b800000000000100000000000000000000 :=
+  remove_sound (i := 130) prior (deny_rank prior (by decide +kernel) rankGraph_valid 3 tape 0 checked)
+end ScalesSearch.Orbit
