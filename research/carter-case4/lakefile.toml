@@ -1,0 +1,13 @@
+name = "carter_case_four"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[require]]
+name = "bvs"
+git = "https://github.com/tejasvi/native-trust.git"
+rev = "903d989f4b1057ab97c7ed5b7cd7bd78e4c3bc28"
+subDir = "addons/bvs"
