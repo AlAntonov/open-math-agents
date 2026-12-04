@@ -1,0 +1,3 @@
+# A space is an undecided incidence, including in the last column.
+initial/case4 -text whitespace=-blank-at-eol
+certificate/*.xz binary
